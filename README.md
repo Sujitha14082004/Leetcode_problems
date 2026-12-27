@@ -193,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3803-count-residue-prefixes](https://github.com/Sujitha14082004/Leetcode_problems/tree/master/3803-count-residue-prefixes) |
 | [3838-weighted-word-mapping](https://github.com/Sujitha14082004/Leetcode_problems/tree/master/3838-weighted-word-mapping) |
 | [3856-trim-trailing-vowels](https://github.com/Sujitha14082004/Leetcode_problems/tree/master/3856-trim-trailing-vowels) |
+| [3894-traffic-signal-color](https://github.com/Sujitha14082004/Leetcode_problems/tree/master/3894-traffic-signal-color) |
 ## Database
 |  |
 | ------- |
@@ -690,6 +691,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3768-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/Sujitha14082004/Leetcode_problems/tree/master/3768-check-if-digits-are-equal-in-string-after-operations-i) |
 | [3783-mirror-distance-of-an-integer](https://github.com/Sujitha14082004/Leetcode_problems/tree/master/3783-mirror-distance-of-an-integer) |
 | [3830-find-closest-person](https://github.com/Sujitha14082004/Leetcode_problems/tree/master/3830-find-closest-person) |
+| [3894-traffic-signal-color](https://github.com/Sujitha14082004/Leetcode_problems/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -1003,6 +1005,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3790-fruits-into-baskets-ii](https://github.com/Sujitha14082004/Leetcode_problems/tree/master/3790-fruits-into-baskets-ii) |
 | [3838-weighted-word-mapping](https://github.com/Sujitha14082004/Leetcode_problems/tree/master/3838-weighted-word-mapping) |
 | [3842-toggle-light-bulbs](https://github.com/Sujitha14082004/Leetcode_problems/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Sujitha14082004/Leetcode_problems/tree/master/3894-traffic-signal-color) |
 | [4058-compute-alternating-sum](https://github.com/Sujitha14082004/Leetcode_problems/tree/master/4058-compute-alternating-sum) |
 ## String Matching
 |  |
